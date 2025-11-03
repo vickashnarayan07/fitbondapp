@@ -1,0 +1,357 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="23727" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="nav-controller">
+    <device id="retina6_1" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="23721"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--Navigation Controller-->
+        <scene sceneID="nav-scene">
+            <objects>
+                <navigationController automaticallyAdjustsScrollViewInsets="NO" navigationBarHidden="YES" id="nav-controller" sceneMemberID="viewController">
+                    <toolbarItems/>
+                    <navigationBar key="navigationBar" contentMode="scaleToFill" id="nav-bar">
+                        <autoresizingMask key="autoresizingMask"/>
+                    </navigationBar>
+                    <nil name="viewControllers"/>
+                    <connections>
+                        <segue destination="BYZ-38-t0r" kind="relationship" relationship="rootViewController" id="root-segue"/>
+                    </connections>
+                </navigationController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="nav-responder" userLabel="First Responder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="-700" y="4"/>
+        </scene>
+        <!--View Controller-->
+        <scene sceneID="tne-QT-ifu">
+            <objects>
+                <viewController id="BYZ-38-t0r" customClass="ViewController" customModule="FitbondUI" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="8bC-Xf-vdC">
+                        <rect key="frame" x="0.0" y="0.0" width="414" height="896"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="image-container-1">
+                                <rect key="frame" x="16" y="96" width="382" height="463"/>
+                                <subviews>
+                                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="onboard1_image" translatesAutoresizingMaskIntoConstraints="NO" id="main-image-1">
+                                        <rect key="frame" x="0.0" y="0.0" width="382" height="463"/>
+                                    </imageView>
+                                </subviews>
+                                <color key="backgroundColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="463" id="image-height-1"/>
+                                    <constraint firstAttribute="bottom" secondItem="main-image-1" secondAttribute="bottom" id="img-bottom-1"/>
+                                    <constraint firstItem="main-image-1" firstAttribute="leading" secondItem="image-container-1" secondAttribute="leading" id="img-lead-1"/>
+                                    <constraint firstItem="main-image-1" firstAttribute="top" secondItem="image-container-1" secondAttribute="top" id="img-top-1"/>
+                                    <constraint firstAttribute="trailing" secondItem="main-image-1" secondAttribute="trailing" id="img-trail-1"/>
+                                </constraints>
+                                <userDefinedRuntimeAttributes>
+                                    <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                                        <integer key="value" value="12"/>
+                                    </userDefinedRuntimeAttribute>
+                                </userDefinedRuntimeAttributes>
+                            </view>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="onboard1_indicator" translatesAutoresizingMaskIntoConstraints="NO" id="indicator-1">
+                                <rect key="frame" x="169.5" y="567" width="75" height="8"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="8" id="ind-height-1"/>
+                                    <constraint firstAttribute="width" constant="75" id="ind-width-1"/>
+                                </constraints>
+                            </imageView>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Track progress and create plans" textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="2" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="title-label-1">
+                                <rect key="frame" x="16" y="595" width="382" height="67"/>
+                                <fontDescription key="fontDescription" type="boldSystem" pointSize="28"/>
+                                <color key="textColor" red="0.96078431372549022" green="0.96078431372549022" blue="0.96078431372549022" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Easily track your client's progress and create personalized workout and diet plans." textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="3" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="desc-label-1">
+                                <rect key="frame" x="16" y="674" width="382" height="38.5"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="16"/>
+                                <color key="textColor" red="0.96078431372549022" green="0.96078431372549022" blue="0.96078431372549022" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="next-button-1">
+                                <rect key="frame" x="16" y="739" width="382" height="48"/>
+                                <color key="backgroundColor" red="0.68235294117647061" green="0.99607843137254903" blue="0.078431372549019607" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="48" id="btn-height-1"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" type="boldSystem" pointSize="16"/>
+                                <inset key="contentEdgeInsets" minX="20" minY="0.0" maxX="20" maxY="0.0"/>
+                                <state key="normal" title="Next">
+                                    <color key="titleColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                </state>
+                                <userDefinedRuntimeAttributes>
+                                    <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                                        <integer key="value" value="24"/>
+                                    </userDefinedRuntimeAttribute>
+                                </userDefinedRuntimeAttributes>
+                                <connections>
+                                    <segue destination="second-onboard" kind="show" id="segue-to-second"/>
+                                </connections>
+                            </button>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="6Tk-OE-BBY"/>
+                        <color key="backgroundColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <constraints>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="bottom" secondItem="next-button-1" secondAttribute="bottom" constant="41" id="btn-bottom-1"/>
+                            <constraint firstItem="next-button-1" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" constant="16" id="btn-lead-1"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="trailing" secondItem="next-button-1" secondAttribute="trailing" constant="16" id="btn-trail-1"/>
+                            <constraint firstItem="desc-label-1" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" constant="16" id="desc-lead-1"/>
+                            <constraint firstItem="desc-label-1" firstAttribute="top" secondItem="title-label-1" secondAttribute="bottom" constant="12" id="desc-top-1"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="trailing" secondItem="desc-label-1" secondAttribute="trailing" constant="16" id="desc-trail-1"/>
+                            <constraint firstItem="image-container-1" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" constant="16" id="img-cont-lead-1"/>
+                            <constraint firstItem="image-container-1" firstAttribute="top" secondItem="6Tk-OE-BBY" secondAttribute="top" id="img-cont-top-1"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="trailing" secondItem="image-container-1" secondAttribute="trailing" constant="16" id="img-cont-trail-1"/>
+                            <constraint firstItem="indicator-1" firstAttribute="centerX" secondItem="8bC-Xf-vdC" secondAttribute="centerX" id="ind-centerx-1"/>
+                            <constraint firstItem="indicator-1" firstAttribute="top" secondItem="image-container-1" secondAttribute="bottom" constant="8" id="ind-top-1"/>
+                            <constraint firstItem="title-label-1" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" constant="16" id="title-lead-1"/>
+                            <constraint firstItem="title-label-1" firstAttribute="top" secondItem="indicator-1" secondAttribute="bottom" constant="20" id="title-top-1"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="trailing" secondItem="title-label-1" secondAttribute="trailing" constant="16" id="title-trail-1"/>
+                        </constraints>
+                        <gestureRecognizers/>
+                        <connections>
+                            <outletCollection property="gestureRecognizers" destination="swipe-left-1" appends="YES" id="swipe-left-conn-1"/>
+                        </connections>
+                    </view>
+                    <navigationItem key="navigationItem" id="nav-item-1"/>
+                    <connections>
+                        <segue destination="second-onboard" kind="show" identifier="swipeToSecond" id="swipe-segue-1"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="dkx-z0-nzr" sceneMemberID="firstResponder"/>
+                <swipeGestureRecognizer direction="left" id="swipe-left-1">
+                    <connections>
+                        <segue destination="second-onboard" kind="show" id="swipe-action-1"/>
+                    </connections>
+                </swipeGestureRecognizer>
+            </objects>
+            <point key="canvasLocation" x="132" y="4"/>
+        </scene>
+        <!--View Controller-->
+        <scene sceneID="second-scene">
+            <objects>
+                <viewController id="second-onboard" customClass="ViewController" customModule="FitbondUI" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="second-view">
+                        <rect key="frame" x="0.0" y="0.0" width="414" height="896"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="image-container-2">
+                                <rect key="frame" x="16" y="96" width="382" height="463"/>
+                                <subviews>
+                                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="onboard2_image" translatesAutoresizingMaskIntoConstraints="NO" id="main-image-2">
+                                        <rect key="frame" x="0.0" y="0.0" width="382" height="463"/>
+                                    </imageView>
+                                </subviews>
+                                <color key="backgroundColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="463" id="image-height-2"/>
+                                    <constraint firstAttribute="bottom" secondItem="main-image-2" secondAttribute="bottom" id="img-bottom-2"/>
+                                    <constraint firstItem="main-image-2" firstAttribute="leading" secondItem="image-container-2" secondAttribute="leading" id="img-lead-2"/>
+                                    <constraint firstItem="main-image-2" firstAttribute="top" secondItem="image-container-2" secondAttribute="top" id="img-top-2"/>
+                                    <constraint firstAttribute="trailing" secondItem="main-image-2" secondAttribute="trailing" id="img-trail-2"/>
+                                </constraints>
+                                <userDefinedRuntimeAttributes>
+                                    <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                                        <integer key="value" value="12"/>
+                                    </userDefinedRuntimeAttribute>
+                                </userDefinedRuntimeAttributes>
+                            </view>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="onboard2_indicator" translatesAutoresizingMaskIntoConstraints="NO" id="indicator-2">
+                                <rect key="frame" x="190" y="567" width="34" height="8"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="8" id="ind-height-2"/>
+                                    <constraint firstAttribute="width" constant="34" id="ind-width-2"/>
+                                </constraints>
+                            </imageView>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Classify client levels" textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="2" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="title-label-2">
+                                <rect key="frame" x="16" y="595" width="382" height="33.5"/>
+                                <fontDescription key="fontDescription" type="boldSystem" pointSize="28"/>
+                                <color key="textColor" red="0.96078431372549022" green="0.96078431372549022" blue="0.96078431372549022" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Whether they are beginner, intermediate or Pro!" textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="3" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="desc-label-2">
+                                <rect key="frame" x="16" y="640.5" width="382" height="19.5"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="16"/>
+                                <color key="textColor" red="0.96078431372549022" green="0.96078431372549022" blue="0.96078431372549022" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="next-button-2">
+                                <rect key="frame" x="16" y="739" width="382" height="48"/>
+                                <color key="backgroundColor" red="0.68235294117647061" green="0.99607843137254903" blue="0.078431372549019607" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="48" id="btn-height-2"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" type="boldSystem" pointSize="16"/>
+                                <inset key="contentEdgeInsets" minX="20" minY="0.0" maxX="20" maxY="0.0"/>
+                                <state key="normal" title="Next">
+                                    <color key="titleColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                </state>
+                                <userDefinedRuntimeAttributes>
+                                    <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                                        <integer key="value" value="24"/>
+                                    </userDefinedRuntimeAttribute>
+                                </userDefinedRuntimeAttributes>
+                                <connections>
+                                    <segue destination="third-onboard" kind="show" id="segue-to-third"/>
+                                </connections>
+                            </button>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="second-safe-area"/>
+                        <color key="backgroundColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <constraints>
+                            <constraint firstItem="second-safe-area" firstAttribute="bottom" secondItem="next-button-2" secondAttribute="bottom" constant="41" id="btn-bottom-2"/>
+                            <constraint firstItem="next-button-2" firstAttribute="leading" secondItem="second-safe-area" secondAttribute="leading" constant="16" id="btn-lead-2"/>
+                            <constraint firstItem="second-safe-area" firstAttribute="trailing" secondItem="next-button-2" secondAttribute="trailing" constant="16" id="btn-trail-2"/>
+                            <constraint firstItem="desc-label-2" firstAttribute="leading" secondItem="second-safe-area" secondAttribute="leading" constant="16" id="desc-lead-2"/>
+                            <constraint firstItem="desc-label-2" firstAttribute="top" secondItem="title-label-2" secondAttribute="bottom" constant="12" id="desc-top-2"/>
+                            <constraint firstItem="second-safe-area" firstAttribute="trailing" secondItem="desc-label-2" secondAttribute="trailing" constant="16" id="desc-trail-2"/>
+                            <constraint firstItem="image-container-2" firstAttribute="leading" secondItem="second-safe-area" secondAttribute="leading" constant="16" id="img-cont-lead-2"/>
+                            <constraint firstItem="image-container-2" firstAttribute="top" secondItem="second-safe-area" secondAttribute="top" id="img-cont-top-2"/>
+                            <constraint firstItem="second-safe-area" firstAttribute="trailing" secondItem="image-container-2" secondAttribute="trailing" constant="16" id="img-cont-trail-2"/>
+                            <constraint firstItem="indicator-2" firstAttribute="centerX" secondItem="second-view" secondAttribute="centerX" id="ind-centerx-2"/>
+                            <constraint firstItem="indicator-2" firstAttribute="top" secondItem="image-container-2" secondAttribute="bottom" constant="8" id="ind-top-2"/>
+                            <constraint firstItem="title-label-2" firstAttribute="leading" secondItem="second-safe-area" secondAttribute="leading" constant="16" id="title-lead-2"/>
+                            <constraint firstItem="title-label-2" firstAttribute="top" secondItem="indicator-2" secondAttribute="bottom" constant="20" id="title-top-2"/>
+                            <constraint firstItem="second-safe-area" firstAttribute="trailing" secondItem="title-label-2" secondAttribute="trailing" constant="16" id="title-trail-2"/>
+                        </constraints>
+                        <gestureRecognizers/>
+                        <connections>
+                            <outletCollection property="gestureRecognizers" destination="swipe-left-2" appends="YES" id="swipe-left-conn-2"/>
+                            <outletCollection property="gestureRecognizers" destination="swipe-right-2" appends="YES" id="swipe-right-conn-2"/>
+                        </connections>
+                    </view>
+                    <navigationItem key="navigationItem" id="nav-item-2"/>
+                    <connections>
+                        <segue destination="third-onboard" kind="show" identifier="swipeToThird" id="swipe-segue-2"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="second-responder" sceneMemberID="firstResponder"/>
+                <swipeGestureRecognizer direction="left" id="swipe-left-2">
+                    <connections>
+                        <segue destination="third-onboard" kind="show" id="swipe-action-2"/>
+                    </connections>
+                </swipeGestureRecognizer>
+                <swipeGestureRecognizer direction="right" id="swipe-right-2">
+                    <connections>
+                        <action selector="swipeBack:" destination="second-onboard" id="swipe-back-2"/>
+                    </connections>
+                </swipeGestureRecognizer>
+            </objects>
+            <point key="canvasLocation" x="900" y="4"/>
+        </scene>
+        <!--Get Started View Controller-->
+        <scene sceneID="third-scene">
+            <objects>
+                <viewController id="third-onboard" customClass="GetStartedViewController" customModule="FitbondUI" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="third-view">
+                        <rect key="frame" x="0.0" y="0.0" width="414" height="896"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="image-container-3">
+                                <rect key="frame" x="16" y="96" width="382" height="463"/>
+                                <subviews>
+                                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="onboard3_image" translatesAutoresizingMaskIntoConstraints="NO" id="main-image-3">
+                                        <rect key="frame" x="0.0" y="0.0" width="382" height="463"/>
+                                    </imageView>
+                                </subviews>
+                                <color key="backgroundColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="463" id="image-height-3"/>
+                                    <constraint firstAttribute="bottom" secondItem="main-image-3" secondAttribute="bottom" id="img-bottom-3"/>
+                                    <constraint firstItem="main-image-3" firstAttribute="leading" secondItem="image-container-3" secondAttribute="leading" id="img-lead-3"/>
+                                    <constraint firstItem="main-image-3" firstAttribute="top" secondItem="image-container-3" secondAttribute="top" id="img-top-3"/>
+                                    <constraint firstAttribute="trailing" secondItem="main-image-3" secondAttribute="trailing" id="img-trail-3"/>
+                                </constraints>
+                                <userDefinedRuntimeAttributes>
+                                    <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                                        <integer key="value" value="12"/>
+                                    </userDefinedRuntimeAttribute>
+                                </userDefinedRuntimeAttributes>
+                            </view>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="onboard3_indicator" translatesAutoresizingMaskIntoConstraints="NO" id="indicator-3">
+                                <rect key="frame" x="108.5" y="567" width="197" height="8"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="8" id="ind-height-3"/>
+                                    <constraint firstAttribute="width" constant="197" id="ind-width-3"/>
+                                </constraints>
+                            </imageView>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Update schedule easily" textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="2" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="title-label-3">
+                                <rect key="frame" x="16" y="595" width="382" height="33.5"/>
+                                <fontDescription key="fontDescription" type="boldSystem" pointSize="28"/>
+                                <color key="textColor" red="0.96078431372549022" green="0.96078431372549022" blue="0.96078431372549022" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Easily update workout, cardio, diet and sleep goals." textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="3" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="desc-label-3">
+                                <rect key="frame" x="16" y="640.5" width="382" height="19.5"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="16"/>
+                                <color key="textColor" red="0.96078431372549022" green="0.96078431372549022" blue="0.96078431372549022" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="get-started-button">
+                                <rect key="frame" x="16" y="739" width="382" height="48"/>
+                                <color key="backgroundColor" red="0.68235294117647061" green="0.99607843137254903" blue="0.078431372549019607" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="48" id="btn-height-3"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" type="boldSystem" pointSize="16"/>
+                                <inset key="contentEdgeInsets" minX="20" minY="0.0" maxX="20" maxY="0.0"/>
+                                <state key="normal" title="Get Started">
+                                    <color key="titleColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                </state>
+                                <userDefinedRuntimeAttributes>
+                                    <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                                        <integer key="value" value="24"/>
+                                    </userDefinedRuntimeAttribute>
+                                </userDefinedRuntimeAttributes>
+                                <connections>
+                                    <action selector="getStartedTapped:" destination="third-onboard" eventType="touchUpInside" id="get-started-action"/>
+                                </connections>
+                            </button>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="third-safe-area"/>
+                        <color key="backgroundColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <constraints>
+                            <constraint firstItem="third-safe-area" firstAttribute="bottom" secondItem="get-started-button" secondAttribute="bottom" constant="41" id="btn-bottom-3"/>
+                            <constraint firstItem="get-started-button" firstAttribute="leading" secondItem="third-safe-area" secondAttribute="leading" constant="16" id="btn-lead-3"/>
+                            <constraint firstItem="third-safe-area" firstAttribute="trailing" secondItem="get-started-button" secondAttribute="trailing" constant="16" id="btn-trail-3"/>
+                            <constraint firstItem="desc-label-3" firstAttribute="leading" secondItem="third-safe-area" secondAttribute="leading" constant="16" id="desc-lead-3"/>
+                            <constraint firstItem="desc-label-3" firstAttribute="top" secondItem="title-label-3" secondAttribute="bottom" constant="12" id="desc-top-3"/>
+                            <constraint firstItem="third-safe-area" firstAttribute="trailing" secondItem="desc-label-3" secondAttribute="trailing" constant="16" id="desc-trail-3"/>
+                            <constraint firstItem="image-container-3" firstAttribute="leading" secondItem="third-safe-area" secondAttribute="leading" constant="16" id="img-cont-lead-3"/>
+                            <constraint firstItem="image-container-3" firstAttribute="top" secondItem="third-safe-area" secondAttribute="top" id="img-cont-top-3"/>
+                            <constraint firstItem="third-safe-area" firstAttribute="trailing" secondItem="image-container-3" secondAttribute="trailing" constant="16" id="img-cont-trail-3"/>
+                            <constraint firstItem="indicator-3" firstAttribute="centerX" secondItem="third-view" secondAttribute="centerX" id="ind-centerx-3"/>
+                            <constraint firstItem="indicator-3" firstAttribute="top" secondItem="image-container-3" secondAttribute="bottom" constant="8" id="ind-top-3"/>
+                            <constraint firstItem="title-label-3" firstAttribute="leading" secondItem="third-safe-area" secondAttribute="leading" constant="16" id="title-lead-3"/>
+                            <constraint firstItem="title-label-3" firstAttribute="top" secondItem="indicator-3" secondAttribute="bottom" constant="20" id="title-top-3"/>
+                            <constraint firstItem="third-safe-area" firstAttribute="trailing" secondItem="title-label-3" secondAttribute="trailing" constant="16" id="title-trail-3"/>
+                        </constraints>
+                        <gestureRecognizers/>
+                        <connections>
+                            <outletCollection property="gestureRecognizers" destination="swipe-right-3" appends="YES" id="swipe-right-conn-3"/>
+                        </connections>
+                    </view>
+                    <navigationItem key="navigationItem" id="nav-item-3"/>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="third-responder" sceneMemberID="firstResponder"/>
+                <swipeGestureRecognizer direction="right" id="swipe-right-3">
+                    <connections>
+                        <action selector="swipeBack:" destination="third-onboard" id="swipe-back-3"/>
+                    </connections>
+                </swipeGestureRecognizer>
+            </objects>
+            <point key="canvasLocation" x="1668" y="4"/>
+        </scene>
+    </scenes>
+    <resources>
+        <image name="onboard1_image" width="512" height="512"/>
+        <image name="onboard1_indicator" width="150" height="16"/>
+        <image name="onboard2_image" width="512" height="512"/>
+        <image name="onboard2_indicator" width="68" height="16"/>
+        <image name="onboard3_image" width="512" height="512"/>
+        <image name="onboard3_indicator" width="394" height="16"/>
+    </resources>
+</document>
